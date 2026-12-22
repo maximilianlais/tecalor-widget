@@ -1,6 +1,6 @@
 {
-  "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-BMT-qyZA.js": {
-    "file": "assets/_virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-BMT-qyZA.js",
+  "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-CbQ0c9C3.js": {
+    "file": "assets/_virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-CbQ0c9C3.js",
     "name": "_virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared",
     "imports": [
       "_vite-preload-helper-BbbETgeG.js"
@@ -58,16 +58,16 @@
     "isEntry": true
   },
   "src/TecalorHeatPumpWidget.tsx": {
-    "file": "assets/TecalorHeatPumpWidget-CdVjA_nd.js",
+    "file": "assets/TecalorHeatPumpWidget-B_PaHCcd.js",
     "name": "TecalorHeatPumpWidget",
     "src": "src/TecalorHeatPumpWidget.tsx",
     "isEntry": true,
     "imports": [
-      "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-BMT-qyZA.js"
+      "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-CbQ0c9C3.js"
     ]
   },
   "src/translations.ts": {
-    "file": "assets/translations-DcGybgZw.js",
+    "file": "assets/translations-Bxafxz8Z.js",
     "name": "translations",
     "src": "src/translations.ts",
     "isEntry": true

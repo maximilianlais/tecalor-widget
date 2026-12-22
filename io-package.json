@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "vis-2-widgets-tecalor",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "news": {
+      "0.2.0": {
+        "en": "Add configurable Tecalor measurements, controls, COP calculation and status alerts",
+        "de": "Konfigurierbare Tecalor-Messwerte, Steuerungen, COP-Berechnung und Statusmeldungen"
+      },
       "0.1.0": {
         "en": "Initial Tecalor heat pump widget scaffold",
         "de": "Initiales Tecalor-Wärmepumpen-Widget-Gerüst"
