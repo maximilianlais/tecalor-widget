@@ -212,7 +212,7 @@ export default class TecalorHeatPumpWidget extends (window.visRxWidget as typeof
         );
     }
 
-    renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
+    renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element | React.JSX.Element[] | null {
         super.renderWidgetBody(props);
 
         const data = this.state.rxData;
@@ -241,19 +241,12 @@ export default class TecalorHeatPumpWidget extends (window.visRxWidget as typeof
             this.state.errorCode !== undefined &&
             this.state.errorCode !== null;
 
-        return (
+        return this.wrapContent(
             <div
                 style={{
-                    width: '100%',
                     height: '100%',
                     boxSizing: 'border-box',
                     overflow: 'auto',
-                    borderRadius: 12,
-                    border: '1px solid #e36f1e',
-                    background: '#fff',
-                    color: '#242424',
-                    padding: 16,
-                    fontFamily: 'sans-serif',
                 }}
             >
                 <h3 style={{ margin: '0 0 16px' }}>{TecalorHeatPumpWidget.t('tecalor_heat_pump')}</h3>
@@ -330,7 +323,9 @@ export default class TecalorHeatPumpWidget extends (window.visRxWidget as typeof
                         <div>{TecalorHeatPumpWidget.t('no_active_warnings')}</div>
                         )}
                 </section>
-            </div>
+            </div>,
+            null,
+            { height: '100%', boxSizing: 'border-box', padding: 16 },
         );
     }
 }
