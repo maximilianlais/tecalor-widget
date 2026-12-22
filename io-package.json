@@ -1,0 +1,67 @@
+{
+  "common": {
+    "name": "vis-2-widgets-tecalor",
+    "version": "0.1.0",
+    "news": {
+      "0.1.0": {
+        "en": "Initial Tecalor heat pump widget scaffold",
+        "de": "Initiales Tecalor-Wärmepumpen-Widget-Gerüst"
+      }
+    },
+    "title": "Tecalor Heat Pump Widgets",
+    "titleLang": {
+      "en": "Tecalor Heat Pump Widgets",
+      "de": "Tecalor-Wärmepumpen-Widgets"
+    },
+    "desc": {
+      "en": "vis-2 widgets for controlling Tecalor heat pump operating mode and temperatures",
+      "de": "vis-2-Widgets zur Steuerung der Tecalor-Wärmepumpenbetriebsart und Temperaturen"
+    },
+    "authors": [
+      "maximilianlais"
+    ],
+    "keywords": [
+      "tecalor",
+      "heat pump",
+      "wärmepumpe",
+      "vis-2"
+    ],
+    "license": "MIT",
+    "platform": "Javascript/Node.js",
+    "icon": "vis-2-widgets-tecalor.svg",
+    "enabled": true,
+    "readme": "https://github.com/maximilianlais/tecalor-widget",
+    "loglevel": "info",
+    "mode": "once",
+    "adminUI": {
+      "config": "none"
+    },
+    "onlyWWW": true,
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "tier": 3,
+    "type": "visualization-widgets",
+    "connectionType": "cloud",
+    "dataSource": "poll",
+    "bundlerType": "module",
+    "visWidgets": {
+      "tecalorWidget": {
+        "i18n": "component",
+        "name": "tecalorWidget",
+        "url": "tecalor/customWidgets.js",
+        "bundlerType": "module",
+        "components": [
+          "TecalorHeatPumpWidget"
+        ]
+      }
+    },
+    "restartAdapters": [
+      "vis-2"
+    ]
+  },
+  "native": {},
+  "objects": [],
+  "instanceObjects": []
+}
