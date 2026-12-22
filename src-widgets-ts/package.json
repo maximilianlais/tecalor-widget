@@ -1,7 +1,7 @@
 {
   "name": "iobroker.vis-2-widgets-tecalor-ts",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "dependencies": {
     "@iobroker/gui-components": "^10.3.11",
@@ -11,7 +11,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "~7.0.2",
-    "vite": "8.3.4",
+    "vite": "8.3.7",
     "vite-plugin-commonjs": "^0.10.4"
   },
   "devDependencies": {

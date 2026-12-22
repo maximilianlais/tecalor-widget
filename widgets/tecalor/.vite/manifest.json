@@ -1,9 +1,9 @@
 {
-  "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-BMT-qyZA.js": {
-    "file": "assets/_virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-BMT-qyZA.js",
+  "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-wAMDjDIb.js": {
+    "file": "assets/_virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-wAMDjDIb.js",
     "name": "_virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared",
     "imports": [
-      "_vite-preload-helper-BbbETgeG.js"
+      "_vite-preload-helper-D97eqSzU.js"
     ],
     "dynamicImports": [
       "virtual:mf:__mfe_internal__tecalorWidget__mf_owner__178119087009363__prebuild__react__prebuild__.js",
@@ -47,8 +47,8 @@
     "file": "assets/utils-TGvTRFYP.js",
     "name": "utils"
   },
-  "_vite-preload-helper-BbbETgeG.js": {
-    "file": "assets/vite-preload-helper-BbbETgeG.js",
+  "_vite-preload-helper-D97eqSzU.js": {
+    "file": "assets/vite-preload-helper-D97eqSzU.js",
     "name": "vite-preload-helper"
   },
   "index.html": {
@@ -58,16 +58,16 @@
     "isEntry": true
   },
   "src/TecalorHeatPumpWidget.tsx": {
-    "file": "assets/TecalorHeatPumpWidget-CdVjA_nd.js",
+    "file": "assets/TecalorHeatPumpWidget-BGt6bnsv.js",
     "name": "TecalorHeatPumpWidget",
     "src": "src/TecalorHeatPumpWidget.tsx",
     "isEntry": true,
     "imports": [
-      "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-BMT-qyZA.js"
+      "__virtual_mf___mfe_internal__tecalorWidget__mf_owner__178119087009363__loadShare__shared-wAMDjDIb.js"
     ]
   },
   "src/translations.ts": {
-    "file": "assets/translations-DcGybgZw.js",
+    "file": "assets/translations-Bxafxz8Z.js",
     "name": "translations",
     "src": "src/translations.ts",
     "isEntry": true
@@ -79,7 +79,7 @@
     "imports": [
       "_dist-DIuNRCOJ.js",
       "_helpers-DQTBz9lO.js",
-      "_vite-preload-helper-BbbETgeG.js"
+      "_vite-preload-helper-D97eqSzU.js"
     ],
     "dynamicImports": [
       "src/TecalorHeatPumpWidget.tsx",
@@ -88,13 +88,13 @@
     ]
   },
   "virtual:mf-localSharedImportMap:__mfe_internal__tecalorWidget__mf_owner__1": {
-    "file": "assets/_virtual_mf-localSharedImportMap___mfe_internal__tecalorWidget__mf_owner__1-OB97Vl_g.js",
+    "file": "assets/_virtual_mf-localSharedImportMap___mfe_internal__tecalorWidget__mf_owner__1-DrDbQa2M.js",
     "name": "_virtual_mf-localSharedImportMap___mfe_internal__tecalorWidget__mf_owner__1",
     "src": "virtual:mf-localSharedImportMap:__mfe_internal__tecalorWidget__mf_owner__1",
     "isDynamicEntry": true,
     "imports": [
       "_dist-DIuNRCOJ.js",
-      "_vite-preload-helper-BbbETgeG.js"
+      "_vite-preload-helper-D97eqSzU.js"
     ],
     "dynamicImports": [
       "virtual:mf:__mfe_internal__tecalorWidget__mf_owner__178119087009363__prebuild__react__prebuild__.js",
@@ -154,12 +154,12 @@
     ]
   },
   "virtual:mf:__mfe_internal__tecalorWidget__mf_owner__1__H_A_I__hostAutoInit__H_A_I__.js": {
-    "file": "assets/hostInit-lWQz4lN8.js",
+    "file": "assets/hostInit-Bqi6JNoZ.js",
     "name": "hostInit",
     "src": "virtual:mf:__mfe_internal__tecalorWidget__mf_owner__1__H_A_I__hostAutoInit__H_A_I__.js",
     "imports": [
       "_helpers-DQTBz9lO.js",
-      "_vite-preload-helper-BbbETgeG.js"
+      "_vite-preload-helper-D97eqSzU.js"
     ],
     "dynamicImports": [
       "virtual:mf-REMOTE_ENTRY_ID:__mfe_internal__tecalorWidget__customWidgets_js",
@@ -167,11 +167,11 @@
     ]
   },
   "virtual:mf:__mfe_internal__tecalorWidget__mf_owner__1__P_S__pendingShares__P_S__.js": {
-    "file": "assets/pendingShares-CxpNaGAC.js",
+    "file": "assets/pendingShares-CwzWwuhc.js",
     "name": "pendingShares",
     "src": "virtual:mf:__mfe_internal__tecalorWidget__mf_owner__1__P_S__pendingShares__P_S__.js",
     "imports": [
-      "_vite-preload-helper-BbbETgeG.js"
+      "_vite-preload-helper-D97eqSzU.js"
     ],
     "dynamicImports": [
       "virtual:mf-localSharedImportMap:__mfe_internal__tecalorWidget__mf_owner__1"

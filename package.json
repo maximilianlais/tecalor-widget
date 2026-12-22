@@ -1,6 +1,6 @@
 {
   "name": "iobroker.vis-2-widgets-tecalor",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "ioBroker vis-2 widgets for Tecalor heat pumps",
   "author": "maximilianlais",
   "license": "MIT",
