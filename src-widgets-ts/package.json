@@ -1,0 +1,24 @@
+{
+  "name": "iobroker.vis-2-widgets-tecalor-ts",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@iobroker/gui-components": "^10.3.11",
+    "@iobroker/types-vis-2": "~2.20.1",
+    "@module-federation/vite": "^1.23.5",
+    "@vitejs/plugin-react": "^6.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "~7.0.2",
+    "vite": "8.3.4",
+    "vite-plugin-commonjs": "^0.10.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0"
+  },
+  "scripts": {
+    "start": "vite --port 4173 --strictPort",
+    "build": "tsc && vite build"
+  }
+}
